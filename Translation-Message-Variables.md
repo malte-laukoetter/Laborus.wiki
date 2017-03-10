@@ -22,3 +22,34 @@ Welcome to the Laborus wiki!
 |JOB_LEVEL_NOT_HIGH_ENOUGH|yes|no|no|||
 |JOB_LEVEL_UP|yes|no|no|||
 |JOB_XP_ACTION_BAR|yes|no|no|||
+
+
+## Job Parameters
+|parameter|description|
+|---------|-----------|
+|job.xp|current amount of xp the player has|
+|job.level|current level the player has in the job|
+|job.name|name of the job|
+|job.selected|true / false (if the job is selected)|
+|job.description|description of the job|
+|job.xp_till_next_level|xp the player is missing to reach the next level|
+|job.xp_for_next_level|xp the player needs to get to the next level|
+
+## Ability Parameters
+|parameter|description|
+|---------|-----------|
+|ability.name|name of the ability|
+|ability.remaining_cooldown|time remaining till the ability can be used again|
+
+## Player Parameters
+|parameter|description|
+|---------|-----------|
+|player.name|name of the player|
+|player.display_name|name of the player in the right formating|
+
+## Other Parameters
+|parameter|description|
+|---------|-----------|
+|xp|amount of xp added|
+|source|name of the source of the command|
+|maxjobs|maximum amount of jobs a player can have|
