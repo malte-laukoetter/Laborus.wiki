@@ -18,7 +18,7 @@
 |COMMAND_TOGGLE_DEACTIVATED|no|no|no|||
 |JOB_ABILITY_CANNOT_START_COOLDOWN|yes|no|yes|||
 |JOB_ABILITY_START|yes|no|yes|||
-|JOB_LEVEL_NOT_HIGH_ENOUGH|yes|no|no|||
+|JOB_LEVEL_NOT_HIGH_ENOUGH|yes|no|no|item||
 |JOB_LEVEL_UP|yes|no|no|||
 |JOB_XP_ACTION_BAR|yes|no|no|||
 
@@ -53,3 +53,4 @@
 |xp|amount of xp added|
 |source|name of the source of the command|
 |maxjobs|maximum amount of jobs a player can have|
+|item|the name of the item used in the blocked action|
