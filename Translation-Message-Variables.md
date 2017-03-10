@@ -1,5 +1,4 @@
-Welcome to the Laborus wiki!
-
+## Messages
 |Message|supports Job parameters| supports Player parameters |supports Ability parameters|other parameters|notice|
 |-------|:---------------------:|:--------------------------:|:-------------------------:|----------------|------|
 |COMMAND_ADDXP_RECEIVE_OTHER|yes|yes|no|xp, source||
@@ -24,7 +23,8 @@ Welcome to the Laborus wiki!
 |JOB_XP_ACTION_BAR|yes|no|no|||
 
 
-## Job Parameters
+## Parameters
+### Job Parameters
 |parameter|description|
 |---------|-----------|
 |job.xp|current amount of xp the player has|
@@ -35,19 +35,19 @@ Welcome to the Laborus wiki!
 |job.xp_till_next_level|xp the player is missing to reach the next level|
 |job.xp_for_next_level|xp the player needs to get to the next level|
 
-## Ability Parameters
+### Ability Parameters
 |parameter|description|
 |---------|-----------|
 |ability.name|name of the ability|
 |ability.remaining_cooldown|time remaining till the ability can be used again|
 
-## Player Parameters
+### Player Parameters
 |parameter|description|
 |---------|-----------|
 |player.name|name of the player|
 |player.display_name|name of the player in the right formating|
 
-## Other Parameters
+### Other Parameters
 |parameter|description|
 |---------|-----------|
 |xp|amount of xp added|
