@@ -14,10 +14,11 @@
 |COMMAND_INFO_HEADER|no|no|no|no|||
 |COMMAND_INFO_LINE|no|yes|no|no|||
 |COMMAND_INFO_SINGLE|no|yes|no|no|||
-|COMMAND_TOGGLE_ACTIVATED|no|no|no|no|||
 |COMMAND_RELOAD_ERROR|no|no|no|no|||
 |COMMAND_RELOAD_START|no|no|no|no|||
 |COMMAND_RELOAD_SUCCESS|no|no|no|no|||
+|COMMAND_TOGGLE_ACTIVATED|no|no|no|no|||
+|COMMAND_TOGGLE_DEACTIVATED|no|no|no|no|||
 |JOB_ABILITY_CANNOT_START_COOLDOWN|yes|yes|no|yes|||
 |JOB_ABILITY_START|yes|yes|no|yes|||
 |JOB_LEVEL_NOT_HIGH_ENOUGH|yes|yes|no|no|item||
