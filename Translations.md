@@ -32,7 +32,7 @@ instead of `JOB_XP_ACTION_BAR` `JOB_XP_ACTION_BAR_miner` if it is for a job with
 
 ## Multiple Languages
 
-If there is more than one language available the plugin will send each message to the player in the language they have chosen in the minecraft client, if this (or a similar eg. en instead of en-us) language isn't there it will use the language of the minecraft server or in the worst case (eg. the language is also not available) the first language it can find.
+If there is more than one language available the plugin will send each message to the player in the language they have chosen in the minecraft client, if this (or a similar eg. en instead of en-us) language isn't there it will use the language set in the `fallbackLanguage` setting and if also this language isn't available it will use the language of the minecraft server or in the worst case (eg. the language is also not available) the first language it can find.
 
 ## Parameters
 ### Job Parameters
