@@ -1,3 +1,5 @@
+An example Translation for german can be found in the [Configuration Cookbook](https://github.com/Lergin/Laborus/tree/master/ConfigurationCookbook/translations).
+
 ## Messages
 |Message|supports special Message per Job|supports Job parameters| supports Player parameters |supports Ability parameters|other parameters|notice|
 |-------|:---:|:---------------------:|:--------------------------:|:-------------------------:|----------------|------|
