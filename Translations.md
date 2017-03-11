@@ -9,7 +9,7 @@ An example Translation for german can be found in the [Configuration Cookbook](h
 |COMMAND_CHANGE_ALREADY_JOINED|no|yes|no|no| | |
 |COMMAND_CHANGE_JOINED|no|yes|no|no| | |
 |COMMAND_CHANGE_LEAVED|no|yes|no|no| | |
-|COMMAND_CHANGE_MISSING_JOB_PERMISSION|no|yes|no|no||  |
+|COMMAND_CHANGE_MISSING_JOB_PERMISSION|no|yes|no|no| |  |
 |COMMAND_CHANGE_NOT_SELECTED|no|yes|no|no| | |
 |COMMAND_CHANGE_TOO_MANY_SELECTED|no|yes|no|no|maxjobs| |
 |COMMAND_INFO_FOOTER|no|no|no|no| | |
