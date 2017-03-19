@@ -1,4 +1,4 @@
-### General
+## General
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -15,9 +15,9 @@
 |translations|the settings for the messages|automatically generated, can be edited, if edited to [] it will stay empty|
 |translationFiles|a map of languages and files that each have a translation configuration for one language. The base path is this folder|{}|
 
-### Jobs
+## Jobs
 
-##### General settings
+### General settings
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -29,7 +29,7 @@
 |ability|the ability of this job|{}|
 |actions|see JobActions|{break=[], place=[], kill=[], damage=[], use=[], tame=[]}|
 
-#### JobActions
+### JobActions
 
 All JobActions need a list of JobItems with the informations
 
@@ -42,7 +42,7 @@ All JobActions need a list of JobItems with the informations
 |use|interaction with the item in the hand (right and left click)|itemtype
 |tame|when an entity is tamed|entitytype
 
-##### Settings for JobItems
+#### Settings for JobItems
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -52,7 +52,7 @@ All JobActions need a list of JobItems with the informations
 
 The items are strings like "minecraft:stone" for stone blocks or "minecraft:wooden_pickaxe" for wooden pickaxes.
 
-#### JobBoni
+### JobBoni
 
 The available boni types are:
 
@@ -66,7 +66,7 @@ The available boni types are:
 
 Each of these Boni have a list of Boni Settings under them.
 
-##### Boni Settings
+#### Boni Settings
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -79,33 +79,33 @@ Each of these Boni have a list of Boni Settings under them.
 
 Extra Settings for the different Boni Types:
 
-###### multiDrop
+##### multiDrop
 
 |Name|Description|Default value|
 |----|-----------|-------------|
 |extraDrops|the amount of extra items|0|
 
-###### ep
+##### ep
 
 |Name|Description|Default value|
 |----|-----------|-------------|
 |minEp|the minimum amount of Ep|0|
 |maxEp|the maximum amount of Ep|0|
 
-###### itemRepair
+##### itemRepair
 
 |Name|Description|Default value|
 |----|-----------|-------------|
 |minPercent|the minimum percent the item gets repaired|0|
 |maxPercent|the maximum percent the item gets repaired|0|
 
-###### itemDrop
+##### itemDrop
 
 |Name|Description|Default value|
 |----|-----------|-------------|
 |item|the itemstack that will be droped|{type="dirt", amount=1}|
 
-###### economy
+##### economy
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -113,7 +113,7 @@ Extra Settings for the different Boni Types:
 |amountMax|the maximum amount of money rewarded|0.0|
 |currency|the id of the currency to use, defaults to the default currency| |
 
-#### Ability
+### Ability
 
 |Name|Description|Default value|
 |----|-----------|-------------|
@@ -121,6 +121,6 @@ Extra Settings for the different Boni Types:
 |cooldown|amount of seconds between uses|0|
 |potionEffect|adds a potion effect to the player|{amplifier=0, duration=1, potionType="minecraft:speed", particles=true, ambiance=false}
 
-### Translation
+## Translation
 
 A Documentation of the Translation Settings and which variables are available can be found in the [Github Wiki](https://github.com/Lergin/Laborus/wiki/Translations) or on [Sponge Ore](https://ore.spongepowered.org/Lergin/Laborus/pages/Translations)
