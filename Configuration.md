@@ -14,6 +14,7 @@
 |commands|the settings for the commands|automatically generated, can be edited|
 |translations|the settings for the messages|automatically generated, can be edited, if edited to [] it will stay empty|
 |translationFiles|a map of languages and files that each have a translation configuration for one language. The base path is this folder|{}|
+|logging|some additional logging settings that enable more messages|{}|
 
 ## Jobs
 
@@ -31,7 +32,7 @@
 
 ### JobActions
 
-All JobActions need a list of JobItems with the informations
+All JobActions need a `items` node with a list of JobItems with the informations
 
 |Name|Description|Supported JobItem items|
 |----|------------|----|
@@ -49,6 +50,7 @@ All JobActions need a list of JobItems with the informations
 |xp|the amount of xp the player gets if he does the action with this item|0.0|
 |needLevel|the level the player needs to have to do this action|0|
 |item|the item of the jobaction|""
+|alsoInOtherJob|activates the check if the item can be used in all jobs|false
 
 The items are strings like "minecraft:stone" for stone blocks or "minecraft:wooden_pickaxe" for wooden pickaxes.
 
@@ -117,6 +119,7 @@ Extra Settings for the different Boni Types:
 
 |Name|Description|Default value|
 |----|-----------|-------------|
+|type|the type of the ability (currently always effect)|effect|
 |name|the name of the ability|""|
 |cooldown|amount of seconds between uses|0|
 |potionEffect|adds a potion effect to the player|{amplifier=0, duration=1, potionType="minecraft:speed", particles=true, ambiance=false}
